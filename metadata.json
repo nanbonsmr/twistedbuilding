@@ -1,0 +1,6 @@
+{
+  "name": "Shanghai Tower Wind Simulator",
+  "description": "Interactive 3D wind tunnel simulator and 3D-printable model generator studying how twist, taper, rounded corners, and vertical grooves reduce wind drag and vortex shedding on tall buildings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
